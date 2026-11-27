@@ -1,0 +1,34 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Fundidora BP",
+    "description": "Logica de la fundidora",
+    "uuid": "7a1d5b7a-3a2e-4c18-9d4b-7f2a1c8e9a01",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 30]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "7a1d5b7a-3a2e-4c18-9d4b-7f2a1c8e9a02",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "7a1d5b7a-3a2e-4c18-9d4b-7f2a1c8e9a03",
+      "entry": "scripts/main.js",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "7a1d5b7a-3a2e-4c18-9d4b-7f2a1c8e9a04",
+      "version": [1, 0, 0]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.16.0"
+    }
+  ]
+}

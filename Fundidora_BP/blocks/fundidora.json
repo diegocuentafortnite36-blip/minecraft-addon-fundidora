@@ -1,0 +1,20 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:block": {
+    "description": {
+      "identifier": "mi_addon:fundidora",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:custom_components": [
+        "mi_addon:fundidora"
+      ],
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3
+      },
+      "minecraft:geometry": "minecraft:geometry.full_block"
+    }
+  }
+}
